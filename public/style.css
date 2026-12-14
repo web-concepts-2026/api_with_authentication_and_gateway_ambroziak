@@ -1,0 +1,79 @@
+body {
+    width: 768px;
+    margin: 0 auto;
+    padding-bottom: 50px;
+    font-family: sans-serif;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    margin: 0 auto;
+}
+
+.login-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+}
+
+.login-error {
+    color: red;
+}
+
+.login-button {
+    height: 30px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.movie-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.movie {
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.pagination-controls {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.pagination-button {
+    width: 100px;
+    height: 50px;
+}
+
+.selected {
+    background-color: #d6cfcf;
+}
+
+[hidden] {
+    display: none;
+}
+
+
+
+

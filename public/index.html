@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Movies</title>
+</head>
+<body>
+    <h1>Movies Page</h1>
+
+    <section id="login-section" class="login-section" hidden>
+        <form id="login-form" class="login-form">
+            <label class="label-input">
+                Login
+                <input class="login-input" name="login" required>
+            </label>
+            <label class="label-password">
+                Password
+                <input class="password-input" name="password" type="password" required>
+            </label>
+            <button type="submit" class="login-button">
+                Log in
+            </button>
+            <p id="login-error" class="login-error" hidden></p>
+        </form>
+    </section>
+
+    <section id="main-section" class="main-section" hidden>
+        <div class="header">
+            <span>Hello, <b id="username"></b>!</span>
+            <button id="logout-button" class="logout-button">
+                Log out
+            </button>
+        </div>
+
+        <ul id="movie-list" class="movie-list">
+
+        </ul>
+
+        <div class="pagination-controls">
+            <button class="pagination-button" type="button">
+                Previous
+            </button>
+            <span id="page-info" class="page-info">
+
+            </span>
+            <button class="pagination-button" type="button">
+                Next
+            </button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
